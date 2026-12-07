@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @mmihail0
-- 17
 - 👀👀👀FAANG👀👀👀👀hire👀👀👀👀me👀👀👀👀
 ### What I use/am good at:
 
